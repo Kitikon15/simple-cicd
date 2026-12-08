@@ -5,10 +5,112 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GitHub Actions CI/CD</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .card {
+            background: #ffffff;
+            max-width: 480px;
+            width: 100%;
+            padding: 40px 36px;
+            border-radius: 16px;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.04), 0 8px 10px -6px rgba(0, 0, 0, 0.02);
+            text-align: center;
+        }
+
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: #ecfdf5;
+            color: #059669;
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 6px 14px;
+            border-radius: 999px;
+            margin-bottom: 24px;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background-color: #10b981;
+            border-radius: 50%;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #0f172a;
+            letter-spacing: -0.02em;
+            margin-bottom: 12px;
+        }
+
+        p {
+            color: #64748b;
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 32px;
+        }
+
+        .divider {
+            height: 1px;
+            background-color: #f1f5f9;
+            margin-bottom: 20px;
+        }
+
+        .meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+
+        .meta strong {
+            color: #475569;
+            font-weight: 500;
+        }
+    </style>
 </head>
 
 <body>
-    <h1>Hello CI/CD!</h1>
-    <p>Software deployed automatically with GitHub Actions.</p>
+
+    <div class="card">
+        <div class="status-badge">
+            <span class="status-dot"></span>
+            <span>Deployed Successfully</span>
+        </div>
+
+        <h1>Hello CI/CD!</h1>
+        <p>Software deployed automatically with GitHub Actions.</p>
+
+        <div class="divider"></div>
+
+        <div class="meta">
+            <span>Branch: <strong>main</strong></span>
+            <span>Pipeline: <strong>GitHub Actions</strong></span>
+        </div>
+    </div>
+
 </body>
+
 </html>
