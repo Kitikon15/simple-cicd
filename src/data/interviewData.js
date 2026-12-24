@@ -129,7 +129,7 @@ const baseMessages = {
   },
   th: {
     title: 'InterviewX · ฝึกสัมภาษณ์',
-    Home: 'Kitikon',
+    Home: 'หน้าหลัก',
     Practice: 'ฝึกสัมภาษณ์',
     History: 'ประวัติ',
     Account: 'บัญชี',
